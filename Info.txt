@@ -1,0 +1,82 @@
+color pallet: 1. Atlantis (#4FD533) / Lime
+	      2. Spanish Green (#869A84) / light green
+	      3. Palm Leaf (#1C4113) / Almost black
+	      4. Tasman (#CDD4CA) / Almost white
+GPT{
+	product(
+		1.translate from dutch to english: "Deze thee is een mix van cannabis en citroen extracten. geen toegevoegde smaken of kleurstoffen. De thee bevat 1 gram cannabis extractie en 1 gram citroen extractie, met plus-minus 11%THC waarde."
+		2.now change it to a more professional text for a description for a product
+	)
+} 
+
+products{
+	1.(Tranquil Chamomile Blend:
+		Ingredients:
+		V	Chamomile flowers / 2g (* 166 = 332g)
+		V	Lemon balm leaves / 1g (* 166 = 166g)
+		V	Lavender buds / 0,5g (* 166 = 83g)
+		V	Cannabis extracts / 1g (* 166 = 166g)
+		(Total / teabag = 4,5g)
+		Description: This calming blend combines the gentle flavors of chamomile and lemon balm with the soothing aroma of lavender. Infused with cannabis extracts, it's the perfect choice for unwinding and finding tranquility.
+	)
+	2.(Harmony Green Tea Fusion:
+		ingredients:
+		X	Green tea leaves / 2g (* 166 = 332g)
+		V	Peppermint leaves / 0,5g (* 166 = 83g)
+		V	Lemon verbena leaves / 0,5g (* 166 = 83g)
+		V	Cannabis extracts / 1g (* 166 = 166g)
+		(Total / teabag = 4g)
+		Description: Discover a harmonious balance of flavors with our green tea fusion. The refreshing notes of peppermint and lemon verbena complement the mild astringency of green tea, while cannabis extracts provide a touch of relaxation.
+	)
+	3.(Revitalizing Rooibos Delight:
+		Ingredients:
+		V	Rooibos tea leaves / 2g (* 166 = 332g)
+		V	Hibiscus petals / 1g (* 166 = 166g)
+		V	Orange peel / 0,5g (* 166 = 83g)
+		V	Cannabis extracts / 1g (* 166 = 166g)
+		(Total / teabag = 4,5g)
+		Description: Indulge in the revitalizing blend of rooibos, hibiscus, and citrus. This caffeine-free infusion is enriched with cannabis extracts, offering a rejuvenating experience for both body and spirit.
+	)
+	4.(Dreamy Lavender Earl Grey:
+		Ingredients:
+		V	Earl Grey tea leaves / 2g (* 166 = 332g)
+		V	Lavender buds / 0,5g (* 166 = 83g)
+		V	Bergamot essence / Few drops (pakt 3)
+		V	Cannabis extracts / 1g (* 166 = 166g)
+		(Total / teabag = 3,5g)
+		Description: Elevate your tea ritual with the classic elegance of Earl Grey infused with the dreamy essence of lavender. Cannabis extracts add a subtle relaxation that enhances the sensory journey.
+	)
+	5.(Spiced Chai Euphoria:
+		Ingredients:
+		V	Assam black tea leaves / 2g (* 166 = 332g) 9,13eu
+		V	Cinnamon bark / 0,5g (* 166 = 83g) 1,1578eu
+		V	Cardamom pods / 2 nuds slightly crushed 57,68eu
+		V	Cannabis extracts / 1g (* 166 = 166g) 199,2eu
+		(Total / teabag = 3,5g) = 267eu
+		Description: Experience the warmth and richness of spiced chai blended with the benefits of cannabis extracts. This aromatic infusion combines robust black tea with exotic spices for a truly euphoric cup.
+	)
+}
+
+Moneyflow{
+	6 tea's
+	1kg cannabis = 1200 euro: 1,2/g
+	1kg Chamomile flowers = 32,50 euro: 0,0325/g
+	1kg Lemon balm leaves = 16,50 euro: 0,0165/g
+	1kg Lavender buds = 33 euro: 0,033/g
+
+	1kg Peppermint leaves = 17,50 euro: 0,0175/g
+	1kg Lemon verbena leaves = 32,50 euro: 0,0325/g
+	1kg Rooibos tea leaves = 19,50 euro: 0,0195/g
+	1kg Hibiscus petals = 17,50 euro: 0,0175/g
+	1kg Orange peel = 19,50 euro: 0,0195/g
+	1kg Earl Grey tea leaves = 27,70 euro: 0,0277/g
+	100ml Bergamot essence = 179,00 euro: 1,79/ml
+	1kg Assam black tea leaves = 27,50 euro: 0,0275/g
+	1kg Cinnamon bark = 13,95 euro: 0,01395/g
+	1kg Cardamom pods = 69,50 euro: 0,0695/g
+	200 packaging = 34,95 euro: 0,175/product
+	600 teabags = 27,41 euro: 0,045/product
+		(Total: 1706.15 euro)
+	1000 / 6 = 166 per kind
+}
+	

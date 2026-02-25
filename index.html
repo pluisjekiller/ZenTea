@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="main.css">
+    <title>ZenTea - Here for Your Relaxation</title>
+</head>
+<body class="body">
+    <div class="loading-screen">
+      <div class="loader"></div>
+    </div>
+    <!-- Age Confirmation Modal -->
+    <div id="ageConfirmationModal" class="modal">
+        <div class="modal-content">
+            <h2>Age Confirmation</h2>
+            <p>Are you 21 years of age or older?</p>
+            <div class="YesButton"><button id="confirmYesButton">Yes, I am 21</button></div>
+            <div class="NoButton"><button id="confirmNoButton">No, I am not 21</button></div>
+        </div>
+    </div>
+    <header class="header">
+        <div class="logo-img"><img src="img/logo.png"/></div>
+        <h1 class="title">Welcome To Our Cannabis Tea Shop!</h1>
+        <p class="welcome">
+            Discover the perfection of cannabis tea. Explore our premium selection, meticulously crafted from top-grade green tea leaves. Elevate your tea experience with us!
+        </p>
+        <button id="shopButton" class="button-shop">Shop Now »</button>
+    </header>
+
+    <footer class="footer-welcome">
+        <p>&copy; 2023 ZenTea Shop. All rights reserved.</p>
+    </footer>
+</body>
+<script>
+
+window.addEventListener("load", function () {
+  // When the page is fully loaded, remove the loading screen
+  document.querySelector(".loading-screen").style.display = "none";
+});
+
+const shopButton = document.getElementById('shopButton');
+        const ageConfirmationModal = document.getElementById('ageConfirmationModal');
+        const confirmYesButton = document.getElementById('confirmYesButton');
+        const confirmNoButton = document.getElementById('confirmNoButton');
+
+        shopButton.addEventListener('click', function() {
+            ageConfirmationModal.style.display = 'block';
+        });
+
+        confirmYesButton.addEventListener('click', function() {
+            // Check age here
+            const age = 21;
+
+            if (age >= 21) {
+                ageConfirmationModal.style.display = 'none';
+                window.location.href = 'shop.html';
+            } 
+        });
+
+        confirmNoButton.addEventListener('click', function() {
+            // Close the tab for underage users
+            window.location.href = 'underage.html';
+        });
+</script>
+</html>

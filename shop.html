@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="main.css">
+    <title>ZenTea - Shop</title>
+</head>
+<body>
+    <div class="loading-screen">
+      <div class="loader"></div>
+    </div>
+    <header>
+        <div class="nav-web">
+            <ul class="topnav">
+                <li><a href="shop.html" class="nav-item active">Shop</a></li>
+                <li><a href="info.html" class="nav-item">Info</a></li>
+                <li><a href="contact.html" class="nav-item">Contact</a></li>
+                <div class="nav-textbox">
+                    <a href="index.html"><p class="nav-text">ZenTea</p></a>
+                </div>
+            </ul>
+        </div>
+        <div class="nav-mobile">
+            <!-- Use any element to open the sidenav -->
+            <span id="menu" onclick="openNav()">&#9776</span>
+            <div id="mySidenav" class="sidenav">
+                <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+                <a href="shop.html" class="nav-item active">Shop</a>
+                <a href="info.html" class="nav-item">Info</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <div class="nav-item-bottom">
+                    <a href="faq.html" class="nav-item">FAQ</a>
+                    <a href="legal.html" class="nav-item">legality</a>
+                    <a href="#" class="nav-item">.......</a>
+                    <a href="index.html"><img src="img/logo.png" class="nav-logo"></a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="product-list">
+        <div class="description-div">
+            
+        </div>
+        <div class="product">
+            <img src="img/product1.jpg" alt="Cannabis Tea 1">
+            <h2 class="product-title">Classic Blend</h2>
+            <p class="product-description">This tea comprises unadulterated cannabis, 
+                devoid of supplementary flavors or colorants. 
+                Crafted utilizing an identical extraction methodology, 
+                the infusion encapsulates 3 grams of pure cannabis extract, 
+                boasting an estimated THC potency of approximately 20%. 
+                A testament to uncompromised quality and botanical authenticity, 
+                this product delivers a genuine cannabis experience.</p><hr>
+                <div class="product-price">€12.00</div>
+            <button class="add-to-cart-button">Add to Cart</button>
+        </div>
+        <div class="description-div">
+
+        </div>
+        <div class="product">
+            <img src="img/product1.jpg" alt="Cannabis Tea 1">
+            <h2 class="product-title">Tranquil Chamomile Blend</h2>
+            <p class="product-description">This tea comprises unadulterated cannabis, 
+                devoid of supplementary flavors or colorants. 
+                Crafted utilizing an identical extraction methodology, 
+                the infusion encapsulates 3 grams of pure cannabis extract, 
+                boasting an estimated THC potency of approximately 20%. 
+                A testament to uncompromised quality and botanical authenticity, 
+                this product delivers a genuine cannabis experience.</p><hr>
+                <div class="product-price">€5.00</div>
+            <button class="add-to-cart-button">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="img/product1.jpg" alt="Cannabis Tea 1">
+            <h2 class="product-title">Harmony Green Tea Fusion</h2>
+            <p class="product-description">This tea comprises unadulterated cannabis, 
+                devoid of supplementary flavors or colorants. 
+                Crafted utilizing an identical extraction methodology, 
+                the infusion encapsulates 3 grams of pure cannabis extract, 
+                boasting an estimated THC potency of approximately 20%. 
+                A testament to uncompromised quality and botanical authenticity, 
+                this product delivers a genuine cannabis experience.</p><hr>
+                <div class="product-price">€5.00</div>
+            <button class="add-to-cart-button">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="img/product1.jpg" alt="Cannabis Tea 1">
+            <h2 class="product-title">Revitalizing Rooibos Delight</h2>
+            <p class="product-description">This tea comprises unadulterated cannabis, 
+                devoid of supplementary flavors or colorants. 
+                Crafted utilizing an identical extraction methodology, 
+                the infusion encapsulates 3 grams of pure cannabis extract, 
+                boasting an estimated THC potency of approximately 20%. 
+                A testament to uncompromised quality and botanical authenticity, 
+                this product delivers a genuine cannabis experience.</p><hr>
+                <div class="product-price">€5.00</div>
+            <button class="add-to-cart-button">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="img/product1.jpg" alt="Cannabis Tea 1">
+            <h2 class="product-title">Dreamy Lavender Earl Grey</h2>
+            <p class="product-description">This tea comprises unadulterated cannabis, 
+                devoid of supplementary flavors or colorants. 
+                Crafted utilizing an identical extraction methodology, 
+                the infusion encapsulates 3 grams of pure cannabis extract, 
+                boasting an estimated THC potency of approximately 20%. 
+                A testament to uncompromised quality and botanical authenticity, 
+                this product delivers a genuine cannabis experience.</p><hr>
+                <div class="product-price">€5.00</div>
+            <button class="add-to-cart-button">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="img/product1.jpg" alt="Cannabis Tea 1">
+            <h2 class="product-title">Spiced Chai Euphoria</h2>
+            <p class="product-description">This tea comprises unadulterated cannabis, 
+                devoid of supplementary flavors or colorants. 
+                Crafted utilizing an identical extraction methodology, 
+                the infusion encapsulates 3 grams of pure cannabis extract, 
+                boasting an estimated THC potency of approximately 20%. 
+                A testament to uncompromised quality and botanical authenticity, 
+                this product delivers a genuine cannabis experience.</p><hr>
+                <div class="product-price">€5.00</div>
+            <button class="add-to-cart-button">Add to Cart</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2023 ZenTea Shop. All rights reserved.</p>
+    </footer>
+    <script>
+    
+    window.addEventListener("load", function () {
+      // When the page is fully loaded, remove the loading screen
+      document.querySelector(".loading-screen").style.display = "none";
+    });
+    
+        /* Set the width of the side navigation to 250px */
+    function openNav() {
+        document.getElementById("mySidenav").style.width = "200px";
+    }
+    
+    /* Set the width of the side navigation to 0 */
+    function closeNav() {
+        document.getElementById("mySidenav").style.width = "0";
+    }
+    
+    // JavaScript code to toggle product details
+    var productTitles = document.getElementsByClassName('product-title');
+    for (var i = 0; i < productTitles.length; i++){
+        productTitles[i].addEventListener("click", function() {
+            "description-div"
+            var productDetails = this.nextElementSibling;
+            
+            if (productDetails.style.display == "block"){
+                productDetails.style.display = "none";
+            }else {
+                productDetails.style.display = "block";
+            }
+        });
+    }
+    
+    </script>
+</body>
+</html>

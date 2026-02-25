@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="under.css">
+    <title>ZenTea - Underaged!</title>
+</head>
+<body class="body">
+    <div class="loading-screen">
+      <div class="loader"></div>
+    </div>
+    <div class="main">
+    <h1 class="title">OOPS it looks like you are not over 21</h1><br>
+        <p class="info">
+            This website offers products that are restricted to individuals above the age of 21 in certain jurisdictions. Kindly ensure the legality of such products in your country before proceeding to access the site, and confirm that you meet the requisite age requirement.
+        </p>
+        <br>
+        <p class="partake">May individuals below the age of 21 partake?</p>
+        <br>
+        <div class="buttons">
+            <div class="yes"><button id="confirmYesButton2">yes</button></div>
+            <div  class="no"><button id="confirmNoButton2">no</button></div>
+        </div>
+    </div>
+
+    <footer class="footer-underage">
+        <p>&copy; 2023 ZenTea Shop. All rights reserved.</p>
+    </footer>
+<script>
+    const confirmYesButton2 = document.getElementById('confirmYesButton2');
+    const confirmNoButton2 = document.getElementById('confirmNoButton2');
+
+    confirmYesButton2.addEventListener('click', function() {
+        window.location.href = 'shop.html';
+    });
+
+    confirmNoButton2.addEventListener('click', function() {
+        window.location.href = 'https://www.youtube.com/watch?v=xvFZjo5PgG0';
+    });
+</script>
+</body>
+</html>

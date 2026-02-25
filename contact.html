@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="main.css">
+    <title>ZenTea - Contact us</title>
+</head>
+<body>
+    <div class="loading-screen">
+      <div class="loader"></div>
+    </div>
+    <header>
+        <div class="nav-web">
+            <ul class="topnav">
+                <li><a href="shop.html" class="nav-item">Shop</a></li>
+                <li><a href="info.html" class="nav-item">Info</a></li>
+                <li><a href="contact.html" class="nav-item active">Contact</a></li>
+                <div class="nav-textbox">
+                    <p class="nav-text">ZenTea</p>
+                </div>
+            </ul>
+        </div>
+        <div class="nav-mobile">
+            <!-- Use any element to open the sidenav -->
+            <span id="menu" onclick="openNav()">&#9776</span>
+            <div id="mySidenav" class="sidenav">
+                <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+                <a href="shop.html" class="nav-item">Shop</a>
+                <a href="info.html" class="nav-item">Info</a>
+                <a href="contact.html" class="nav-item active">Contact</a>
+                <div class="nav-item-bottom">
+                    <a href="faq.html" class="nav-item">FAQ</a>
+                    <a href="legal.html" class="nav-item">legality</a>
+                    <a href="#" class="nav-item">.......</a>
+                    <a href="index.html"><img src="img/logo.png" class="nav-logo"></a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="no-info">
+          <h2>No contact Info</h2>
+        </section>
+      </main>
+
+    <footer class="footer">
+        <p>&copy; 2023 ZenTea Shop. All rights reserved.</p>
+    </footer>
+    <script>
+    
+    window.addEventListener("load", function () {
+      // When the page is fully loaded, remove the loading screen
+      document.querySelector(".loading-screen").style.display = "none";
+    });
+    
+        /* Set the width of the side navigation to 250px */
+    function openNav() {
+        document.getElementById("mySidenav").style.width = "200px";
+    }
+    
+    /* Set the width of the side navigation to 0 */
+    function closeNav() {
+        document.getElementById("mySidenav").style.width = "0";
+    }
+</script>
+</body>
+</html>
